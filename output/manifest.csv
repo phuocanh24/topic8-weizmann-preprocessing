@@ -1,0 +1,12 @@
+﻿person,action,video_path,frame_count,fps,width,height
+original,bag,data\videos\original_bag.avi,59,25.0,180,144
+original,briefcase,data\videos\original_briefcase.avi,42,25.0,180,144
+original,dog,data\videos\original_dog.avi,54,25.0,180,144
+original,kneesup,data\videos\original_kneesup.avi,103,25.0,180,144
+original,limp,data\videos\original_limp.avi,106,25.0,180,144
+original,moonwalk,data\videos\original_moonwalk.avi,66,25.0,180,144
+original,nofeet,data\videos\original_nofeet.avi,59,25.0,180,144
+original,normwalk,data\videos\original_normwalk.avi,62,25.0,180,144
+original,pole,data\videos\original_pole.avi,62,25.0,180,144
+original,skirt,data\videos\original_skirt.avi,51,25.0,180,144
+original,tronch2,data\videos\original_tronch2.avi,54,25.0,180,144

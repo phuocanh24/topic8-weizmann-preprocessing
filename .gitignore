@@ -1,23 +1,11 @@
-# Python
+# Python cache
 __pycache__/
 *.pyc
+
+# Virtual environment
 .venv/
 venv/
 env/
-
-# Dataset video / zip
-data/videos/
-data/*.zip
-data/weizmann_dataset/
-
-# Output kết quả
-output/
-*.png
-*.jpg
-*.jpeg
-
-# VS Code
-.vscode/
 
 # OS
 .DS_Store
